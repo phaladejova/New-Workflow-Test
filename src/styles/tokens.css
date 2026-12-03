@@ -63,4 +63,34 @@
   --padding-button-top-bottom-s: 2px;
   /* corner-radius/button */
   --corner-radius-button: 8px;
+  /* color/background/button/switch-thumb */
+  --color-background-button-switch-thumb: #ffffff;
+  /* color/background/button/toggle/off/enabled */
+  --color-background-button-toggle-off-enabled: #84888c;
+  /* color/background/button/toggle/off/hovered */
+  --color-background-button-toggle-off-hovered: #007ae4;
+  /* color/background/button/toggle/off/focused */
+  --color-background-button-toggle-off-focused: #87c1ff;
+  /* color/background/button/toggle/off/pressed */
+  --color-background-button-toggle-off-pressed: #0066cc;
+  /* color/background/button/toggle/off/disabled */
+  --color-background-button-toggle-off-disabled: #d3d7db;
+  /* color/background/button/toggle/on/enabled */
+  --color-background-button-toggle-on-enabled: #0066cc;
+  /* color/background/button/toggle/on/hovered */
+  --color-background-button-toggle-on-hovered: #007ae4;
+  /* color/background/button/toggle/on/focused */
+  --color-background-button-toggle-on-focused: #87c1ff;
+  /* color/background/button/toggle/on/pressed */
+  --color-background-button-toggle-on-pressed: #0066cc;
+  /* color/background/button/toggle/on/disabled */
+  --color-background-button-toggle-on-disabled: #e1e5e8;
+  /* color/border/button/focused */
+  --color-border-button-focused: #50a8ff;
+  /* size/switcher-s */
+  --size-switcher-s: 12px;
+  /* size/switcher-m */
+  --size-switcher-m: 16px;
+  /* size/switcher-l */
+  --size-switcher-l: 20px;
 }

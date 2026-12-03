@@ -75,6 +75,8 @@ Use the Figma variant as `name` when a component has one story per variant. The 
 
 Button Primary is the exception. Keep a single `Primary` story. Size, state, and order are Controls on that story, not separate sidebar items. Icons live in `src/components/ButtonPrimary/icons/`.
 
+Toggle Switch is also one story. Size, state, and checked are Controls, not separate sidebar items.
+
 There is already one `CssCheck` story, on the primary button. Do not add a second one.
 
 Run `npx tsc --noEmit`. Then render the component and check the computed box against the screenshot: height, padding, gap, radius, label color, icon size, background, and border. Fix mismatches before pushing.
