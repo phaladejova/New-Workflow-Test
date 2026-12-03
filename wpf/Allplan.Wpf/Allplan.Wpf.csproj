@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Allplan.Wpf</RootNamespace>
+    <AssemblyName>Allplan.Wpf</AssemblyName>
+    <Description>Allplan 2028 WPF controls. ButtonPrimary matches the Figma text button set.</Description>
+  </PropertyGroup>
+</Project>
